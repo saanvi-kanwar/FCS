@@ -1,0 +1,42 @@
+Experiment 7: Git repository and version control
+Author: Saanvi Singh Kanwar
+
+1.  Creating a local repository
+
+Git records versions of files. A repository contains a working tree, staging area and commit history. Configure an identity locally for this practice repository.
+
+2.  Staging and committing
+
+git add stages the current contents. git diff --cached shows staged changes. git commit records a snapshot with a message. A commit does not automatically upload anything.
+
+3.  Viewing commit history
+
+git log shows commits and metadata. --oneline provides a compact view. git show displays a commit and its changes.
+
+4.  Checking changes and branches
+
+git status reports working tree state. git diff compares unstaged changes. A branch is a movable reference to a commit. git switch creates or selects a branch.
+
+Reviewing changes
+
+Unstaged changes differ from the index; staged changes differ from the last commit. Review both before committing. Run these commands inside the repository created above.
+
+Command syntax / procedure:
+
+git status --short; git diff; git diff --staged; git log --oneline
+
+git status --short; git diff; git diff --staged; git log --oneline
+
+Tracking files
+
+git ls-files lists tracked paths. git show displays commit information. A branch points to a commit. A local commit does not automatically publish files to GitHub.
+
+Command syntax / procedure:
+
+git ls-files; git show --stat HEAD; git branch
+
+git ls-files; git show --stat HEAD; git branch
+
+Git working states
+
+The working tree contains editable files, the staging area records the proposed next snapshot, and a commit records that snapshot in repository history. git status identifies changes in each state.

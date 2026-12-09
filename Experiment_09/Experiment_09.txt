@@ -1,0 +1,42 @@
+Experiment 9: GitHub repository and synchronization
+Author: Saanvi Singh Kanwar
+
+1.  Creating a GitHub repository
+
+Sign in to GitHub, select New repository, enter a name such as fcs-lab, choose visibility and create an empty repository. Do not initialize a README if pushing an existing unrelated local history.
+
+2.  Connecting a remote
+
+Copy the actual repository HTTPS URL from GitHub. origin is a conventional remote name. Replace USER with the real account name. Authentication may use a credential manager or token; never include credentials in a report.
+
+3.  Cloning and pulling
+
+git clone copies a remote repository. git fetch downloads remote references without merging. git pull integrates remote changes. --ff-only prevents an unexpected merge commit.
+
+4.  Updating and resolving differences
+
+Edit a file, stage and commit, then push. If a push is rejected because remote history changed, fetch and inspect the differences before integrating. Do not force push shared work.
+
+Remote configuration
+
+Check the remote URL and current branch before synchronizing. Create the repository in GitHub first. Use an authorized account and do not include passwords or tokens in screenshots.
+
+Command syntax / procedure:
+
+git remote -v; git branch --show-current; git status
+
+git remote -v; git branch --show-current; git status
+
+Synchronization procedure
+
+These commands require an existing authorized remote and a main branch. Fetch downloads references without merging. A fast-forward-only pull refuses divergent history. Resolve conflicts before pushing; do not force push shared work.
+
+Command syntax / procedure:
+
+git fetch origin; git log --oneline --all; git pull --ff-only origin main; git push -u origin main
+
+git fetch origin; git log --oneline --all; git pull --ff-only origin main; git push -u origin main
+
+Remote synchronization
+
+git remote -v lists configured remote addresses. Fetch retrieves remote history without changing the working tree; pull integrates remote changes. Push transfers local commits when authentication and permissions permit.
